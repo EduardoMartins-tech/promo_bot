@@ -1,0 +1,15 @@
+# Ambiente e segredos
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dados locais (histórico de promoções já postadas)
+data/*.json
+
+# IDEs
+.vscode/
+.idea/
